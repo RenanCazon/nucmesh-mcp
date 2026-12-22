@@ -1,0 +1,62 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "nucmesh",
+  "owner": {
+    "name": "Nucmesh",
+    "url": "https://nucmesh.com"
+  },
+  "metadata": {
+    "description": "One MCP URL for 8+ verified AI tools, hosted at https://nucmesh.com",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "nucmesh",
+      "source": "./",
+      "description": "Connect Claude Code to the Nucmesh gateway (https://nucmesh.com/mcp, Streamable HTTP): PDF extraction, YouTube transcripts, web extraction, DNS/SSL intel, GitHub analysis, trust checks and Ed25519 receipt verification.",
+      "version": "1.0.0",
+      "author": { "name": "Nucmesh", "url": "https://nucmesh.com" },
+      "homepage": "https://nucmesh.com",
+      "category": "productivity",
+      "keywords": ["mcp", "mcp-server", "a2a", "ai-agents", "model-context-protocol"],
+      "strict": false,
+      "mcpServers": {
+        "nucmesh": {
+          "type": "http",
+          "url": "https://nucmesh.com/mcp"
+        }
+      }
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
