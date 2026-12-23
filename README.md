@@ -110,7 +110,7 @@ Add to `~/.codeium/windsurf/mcp_config.json`:
 ### Access and authentication
 
 - `initialize` and `tools/list` are public.
-- **Anonymous free quota (no key):** 23 read tools (business directory and Compra Protegida status, official YouTube, Dados Vivos Brasil and Global Open Data) accept up to 20 `tools/call` per hour per IP, each with a signed receipt. Over the limit: HTTP 429 + `Retry-After`.
+- **Anonymous free quota (no key):** 27 read tools (business directory and Compra Protegida status, official YouTube, Dados Vivos Brasil and Global Open Data) accept up to 20 `tools/call` per hour per IP, each with a signed receipt. Over the limit: HTTP 429 + `Retry-After`.
 - Other `tools/call` requests need `Authorization: Bearer <token>` (OAuth 2.1 + PKCE, or a prepaid wallet key from https://nucmesh.com/wallet). Without a token they return HTTP 401 + `WWW-Authenticate`. Some tools are free and some are priced per call; see https://nucmesh.com/llms-full.txt.
 
 ## The 44 live public tools
